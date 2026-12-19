@@ -7,17 +7,9 @@
 </head>
 <body style="margin: 0px; overflow: hidden;">
 <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;" vr-mode-ui="enabled: false">
-<!-- Custom Marker (marker01.patt) + Custom 3D Object (chair.glb) -->
 <a-marker type="pattern" url="markers/marker01.patt" smooth="true"
 smoothCount="10" smoothTolerance="0.01" smoothThreshold="5">
-<!--
-  Standing on the marker: the chair model is already upright (legs at height 0),
-  so no rotation is needed and position 0 0 0 puts the legs on the marker.
-  Size: 1 unit = the width of the printed marker's black square.
-  At scale 1 the chair is 0.77 units tall, so real size = 1 / (marker width in metres):
-    marker 5 cm -> 20,  marker 8 cm -> 12.5,  marker 10 cm -> 10,  marker 15 cm -> 6.7
--->
-<a-entity gltf-model="models/chair.glb" position="0 0 0" rotation="0 0 0" scale="10 10 10"></a-entity>
+<a-entity gltf-model="models/chair.glb" position="0 0 0" rotation="0 0 0" scale="5 5 5"></a-entity>
 </a-marker>
 <a-entity camera></a-entity>
 </a-scene>
